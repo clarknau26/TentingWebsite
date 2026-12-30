@@ -1,0 +1,621 @@
+[
+  {
+    "id": 1,
+    "people": [
+      {
+        "name": "Patrick Ngongba II",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 21,
+        "position": "C",
+        "year": "Jr.",
+        "height": "6' 11''",
+        "weight": 250,
+        "hometown": "Manassas, Va.",
+        "school": "St. Paul VI",
+        "instagram": "https://www.instagram.com/_bigpatt_/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 11,
+          "pts": 151,
+          "reb": 75,
+          "ast": 35,
+          "stl": 6,
+          "blk": 21
+        }
+      },
+      {
+        "name": "Dame Sarr",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 7,
+        "position": "G/F",
+        "year": "So.",
+        "height": "6' 8''",
+        "weight": 200,
+        "hometown": "Oderzo, Italy",
+        "school": "FC Barcelona*",
+        "instagram": "https://www.instagram.com/dame.sarr7/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 126,
+          "reb": 51,
+          "ast": 24,
+          "stl": 17,
+          "blk": 8
+        }
+      },
+      {
+        "name": "Joaquim Boumtje Boumtje",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 30,
+        "position": "F/C",
+        "year": "Fr.",
+        "height": "7' 2''",
+        "weight": 250,
+        "hometown": "Oviedo, Fla.",
+        "school": "FC Barcelona*",
+        "instagram": "https://www.instagram.com/jboumtjeboumtje/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 137,
+          "reb": 80,
+          "ast": 7,
+          "stl": 12,
+          "blk": 15
+        }
+      },
+      {
+        "name": "Jayce McCain",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Player Development Specialist"
+      },
+      {
+        "name": "Mike Schrage",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Special Assistant to the Head Coach"
+      }
+    ],
+    "games": [
+      "Army West Point",
+      "Coastal Carolina",
+      "Michigan State"
+    ],
+    "extra": "Countdown to Craziness, Belmont",
+    "resources": [
+      [
+        "Countdown recap",
+        "https://goduke.com/news/2026/10/3/mens-basketball-debuts-at-countdown-to-craziness"
+      ],
+      [
+        "Blue Planet Episode 4",
+        "https://www.youtube.com/watch?v=xuIwrMVVPsA"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  },
+  {
+    "id": 2,
+    "people": [
+      {
+        "name": "John Blackwell",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 13,
+        "position": "G",
+        "year": "Sr.",
+        "height": "6' 5''",
+        "weight": 205,
+        "hometown": "Bloomfield Hills, Mich.",
+        "school": "Brother Rice Previous college: Wisconsin",
+        "instagram": "https://www.instagram.com/thejohnblackwell/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 164,
+          "reb": 48,
+          "ast": 16,
+          "stl": 6,
+          "blk": 2
+        }
+      },
+      {
+        "name": "Jacob Theodosiou",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 26,
+        "position": "G",
+        "year": "Sr.",
+        "height": "6' 4''",
+        "weight": 205,
+        "hometown": "Waterloo, Ontario, Canada",
+        "school": "Western Reserve Academy Previous college: Loyola Maryland",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 4,
+          "pts": 2,
+          "reb": 1,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0
+        }
+      },
+      {
+        "name": "Chris Carrawell",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Associate Head Coach"
+      }
+    ],
+    "games": [
+      "SIUE",
+      "Illinois",
+      "Washington State"
+    ],
+    "extra": "Tennessee and Kansas exhibitions",
+    "resources": [
+      [
+        "Preseason schedule",
+        "https://goduke.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      [
+        "Official season videos",
+        "https://youtube.com/playlist?list=PLKENuNVngPGPVB5oXzTYMhuHUYDLsdznB"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  },
+  {
+    "id": 3,
+    "people": [
+      {
+        "name": "Cameron Williams",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 14,
+        "position": "F",
+        "year": "Fr.",
+        "height": "7' 0''",
+        "weight": 215,
+        "hometown": "Phoenix, Ariz.",
+        "school": "St. Mary's",
+        "instagram": "https://www.instagram.com/cameronwilliams_25/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 11,
+          "pts": 53,
+          "reb": 41,
+          "ast": 5,
+          "stl": 5,
+          "blk": 16
+        }
+      },
+      {
+        "name": "Maxime Meyer",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 15,
+        "position": "C",
+        "year": "Fr.",
+        "height": "7' 1''",
+        "weight": 225,
+        "hometown": "Toronto, Ontario, Canada",
+        "school": "IMG Academy",
+        "instagram": "https://www.instagram.com/maxime.meyer/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 4,
+          "pts": 6,
+          "reb": 11,
+          "ast": 2,
+          "stl": 0,
+          "blk": 3
+        }
+      },
+      {
+        "name": "Emanuel Dildy",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Associate Head Coach"
+      }
+    ],
+    "games": [
+      "UConn",
+      "Florida",
+      "Harvard"
+    ],
+    "extra": "Blue Planet episodes 1-4",
+    "resources": [
+      [
+        "Blue Planet Episode 1",
+        "https://www.youtube.com/watch?v=qQTpvxuM7QE"
+      ],
+      [
+        "Blue Planet Episode 2",
+        "https://www.youtube.com/watch?v=OhpRj_n6XdM"
+      ],
+      [
+        "Full 2026–27 playlist",
+        "https://youtube.com/playlist?list=PLKENuNVngPGPVB5oXzTYMhuHUYDLsdznB"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  },
+  {
+    "id": 4,
+    "people": [
+      {
+        "name": "Cayden Boozer",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 2,
+        "position": "G",
+        "year": "So.",
+        "height": "6' 4''",
+        "weight": 195,
+        "hometown": "Miami, Fla.",
+        "school": "Columbus",
+        "instagram": "https://www.instagram.com/caydenboozer/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 127,
+          "reb": 53,
+          "ast": 57,
+          "stl": 15,
+          "blk": 0
+        }
+      },
+      {
+        "name": "Sebastian Wilkins",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 5,
+        "position": "G/F",
+        "year": "So.",
+        "height": "6' 8''",
+        "weight": 220,
+        "hometown": "Boston, Mass.",
+        "school": "Brewster Academy",
+        "instagram": "https://www.instagram.com/sebastian.wilkins/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 77,
+          "reb": 48,
+          "ast": 7,
+          "stl": 13,
+          "blk": 5
+        }
+      },
+      {
+        "name": "Tyler Thornton",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Assistant Coach"
+      }
+    ],
+    "games": [
+      "Georgia",
+      "Campbell",
+      "Grambling State"
+    ],
+    "extra": "Blue Planet episodes 5+",
+    "resources": [
+      [
+        "2026–27 playlist, episodes 5 onward",
+        "https://youtube.com/playlist?list=PLKENuNVngPGPVB5oXzTYMhuHUYDLsdznB"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  },
+  {
+    "id": 5,
+    "people": [
+      {
+        "name": "Deron Rippey Jr.",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 3,
+        "position": "G",
+        "year": "Fr.",
+        "height": "6' 3''",
+        "weight": 185,
+        "hometown": "Brooklyn, N.Y.",
+        "school": "Blair Academy",
+        "instagram": "https://www.instagram.com/deronrippeyjr/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 12,
+          "pts": 32,
+          "reb": 10,
+          "ast": 21,
+          "stl": 10,
+          "blk": 1
+        }
+      },
+      {
+        "name": "Bryson Howard",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 12,
+        "position": "G",
+        "year": "Fr.",
+        "height": "6' 4''",
+        "weight": 190,
+        "hometown": "Dallas, Texas",
+        "school": "Frisco Heritage",
+        "instagram": "https://www.instagram.com/selfmade.bryson/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 9,
+          "pts": 58,
+          "reb": 28,
+          "ast": 4,
+          "stl": 5,
+          "blk": 3
+        }
+      },
+      {
+        "name": "Drew Scharnowski",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 8,
+        "position": "F",
+        "year": "Sr.",
+        "height": "6' 10''",
+        "weight": 240,
+        "hometown": "Burlington, Ill.",
+        "school": "Burlington Central Previous college: Belmont",
+        "instagram": "https://www.instagram.com/drewscharnowski/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 11,
+          "pts": 33,
+          "reb": 24,
+          "ast": 8,
+          "stl": 9,
+          "blk": 2
+        }
+      },
+      {
+        "name": "KJ Conklin",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Assistant Coach"
+      }
+    ],
+    "games": [
+      "Texas Tech",
+      "Georgia Tech"
+    ],
+    "extra": "Team social media and interviews",
+    "resources": [
+      [
+        "Official team media hub",
+        "https://linktr.ee/DukeMBB"
+      ],
+      [
+        "The Brotherhood Podcast",
+        "https://youtube.com/playlist?list=PLKENuNVngPGM9eKlZ8zEMBhM0LwgBul1b"
+      ],
+      [
+        "The 98%",
+        "https://dukembb.substack.com/"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  },
+  {
+    "id": 6,
+    "people": [
+      {
+        "name": "Caleb Foster",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 1,
+        "position": "G",
+        "year": "Sr.",
+        "height": "6' 5''",
+        "weight": 200,
+        "hometown": "Harrisburg, N.C.",
+        "school": "Notre Dame (Calif.)",
+        "instagram": "https://www.instagram.com/iamcalebfoster/",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 13,
+          "pts": 100,
+          "reb": 37,
+          "ast": 27,
+          "stl": 6,
+          "blk": 1
+        }
+      },
+      {
+        "name": "Nick Arnold",
+        "kind": "player",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "number": 55,
+        "position": "G",
+        "year": "Fr.",
+        "height": "5' 11''",
+        "weight": 175,
+        "hometown": "Mooresville, N.C.",
+        "school": "Davidson Day",
+        "baselineStats": {
+          "checked": "2026-12-30",
+          "through": "2026-12-21",
+          "source": "https://goduke.com/sports/mens-basketball/stats/2026-27",
+          "gp": 1,
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "stl": 0,
+          "blk": 0
+        }
+      },
+      {
+        "name": "Jon Scheyer",
+        "kind": "staff",
+        "source": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+        "verified": "2026-12-30",
+        "title": "Head Coach"
+      }
+    ],
+    "games": [
+      "California",
+      "Syracuse"
+    ],
+    "extra": "Support staff, awards and rankings",
+    "resources": [
+      [
+        "GoDuke staff directory",
+        "https://goduke.com/staff-directory"
+      ],
+      [
+        "Current game notes",
+        "https://goduke.com/documents/download/2026/12/27/Georgia_Tech__12-30-26_.pdf"
+      ],
+      [
+        "Cumulative statistics",
+        "https://goduke.com/sports/mens-basketball/stats/2026-27"
+      ]
+    ],
+    "todo": [
+      "Know every assigned name, number and hometown",
+      "Learn final scores, dates and venues",
+      "Recite the game statistical leaders",
+      "Check records, debuts and availability",
+      "Review incidents and celebrations",
+      "Read pregame and postgame coverage",
+      "Check Duke–opponent connections"
+    ],
+    "manualNote": "Video scenes, social posts, awards and roster biographies need a separate source check. Statistics refresh automatically.",
+    "futureGames": {
+      "Georgia Tech": "2026-12-30",
+      "California": "2027-01-02",
+      "Syracuse": "2027-01-05"
+    }
+  }
+]

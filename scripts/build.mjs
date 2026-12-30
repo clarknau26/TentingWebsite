@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';
+const root=new URL('../',import.meta.url);const [html,css,core,app,data,assignments]=await Promise.all(['public/template.html','public/style.css','public/core.js','public/app.js','data/latest.json','data/assignments.json'].map(p=>fs.readFile(new URL(p,root),'utf8')));
+const safe=t=>t.replace(/<\//g,'<\\/');const built=html.replace('/*STYLE*/',css).replace('/*CORE*/',safe(core)).replace('/*APP*/',safe(app)).replace('<!--BOOTSTRAP-->',`<script type="application/json" id="bootstrap">${safe(data)}</script><script type="application/json" id="assignments">${safe(assignments)}</script>`);
+await fs.writeFile(new URL('public/index.html',root),built);await fs.mkdir(new URL('public/data/',root),{recursive:true});await fs.copyFile(new URL('data/latest.json',root),new URL('public/data/latest.json',root));console.log('Built standalone public/index.html');
